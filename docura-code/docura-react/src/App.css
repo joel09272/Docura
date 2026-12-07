@@ -1,0 +1,13 @@
+:root { font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #30272b; background: #fbf8f6; }
+body { margin: 0; background: #fbf8f6; }
+.docura-hero { padding: 5rem 0; background: linear-gradient(135deg, #fff0e8, #f9e1e8); }
+.eyebrow { color: #9b536b; text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; font-weight: 700; }
+.hero-card { border-radius: 1.25rem; background: rgba(255,255,255,.88); }
+.auth-container { min-height: calc(100vh - 70px); display: grid; place-items: center; padding-top: 2rem; padding-bottom: 2rem; }
+.auth-card { width: min(100%, 480px); border-radius: 1rem; }
+.docura-workspace { display: flex; min-height: calc(100vh - 56px); }
+.docura-sidebar { width: 245px; flex: 0 0 245px; padding: 1.5rem 1rem; background: #fff; border-right: 1px solid #eee4e2; }
+.docura-sidebar .nav-link { color: #59474e; border-radius: .5rem; }
+.docura-sidebar .nav-link.active { color: #fff; background: #8e5268; }
+.docura-content { flex: 1; min-width: 0; padding: 2rem; }
+@media (max-width: 767px) { .docura-workspace { display: block; } .docura-sidebar { width: 100%; border-right: 0; border-bottom: 1px solid #eee4e2; } .docura-content { padding: 1.25rem; } }

@@ -1,0 +1,289 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@docura.local",
+      "password": "$2a$10$NbssoAYzJDYJPEA84WATSeHFl1dlW9mO8Bg0Ajr2EMF.P9187Glq6",
+      "nombre": "Administración Doçura",
+      "rol": "admin",
+      "activo": true
+    },
+    {
+      "id": "2",
+      "email": "reposteria@docura.local",
+      "password": "$2a$10$ninjgyYAw3cEJT0mdLH.0elzjQl2jkehA/rgY.BlVer0R6nbaufkO",
+      "nombre": "Taller Repostería",
+      "rol": "repostero",
+      "activo": true
+    },
+    {
+      "email": "pepito@gmail.com",
+      "password": "$2a$10$aVDwm4j9QXsGf3gYCcDKXO86GwAhkdn2/8PKWQIr5I5UlC6H07qp6",
+      "nombre": "pepito perez",
+      "rol": "cliente",
+      "activo": true,
+      "id": "osQ3eAU"
+    }
+  ],
+  "clientes": [
+    {
+      "id": "1",
+      "nombre": "Valentina Ríos",
+      "telefono": "3105550101",
+      "correo": "valentina.rios@example.com",
+      "canalPreferido": "web",
+      "notas": "Prefiere tortas sin azúcar y entregas en la mañana",
+      "activo": true
+    },
+    {
+      "id": "2",
+      "nombre": "Cafetería El Horno",
+      "telefono": "3125550192",
+      "correo": "compras@elhorno.example.com",
+      "canalPreferido": "escritorio",
+      "notas": "Pedido recurrente semanal de repostería",
+      "activo": true
+    },
+    {
+      "nombre": "pepito perez",
+      "correo": "pepito@gmail.com",
+      "telefono": "123456789",
+      "id": "QjwE-X7"
+    }
+  ],
+  "empleados": [
+    {
+      "id": "1",
+      "nombre": "Camila Mendoza",
+      "cargo": "Jefa de Pastelería",
+      "turno": "mañana",
+      "activo": true
+    },
+    {
+      "id": "2",
+      "nombre": "Andrés Gómez",
+      "cargo": "Auxiliar de Ventas y Despacho",
+      "turno": "tarde",
+      "activo": true
+    }
+  ],
+  "productos": [
+    {
+      "id": "1",
+      "nombre": "Torta artesanal de frutos rojos",
+      "descripcion": "Bizcocho suave con crema pastelera y reducción de frutos rojos",
+      "precio": 58000,
+      "costoUnitario": 34000,
+      "categoria": "tortas",
+      "activo": true
+    },
+    {
+      "id": "2",
+      "nombre": "Caja de 6 alfajores rellenos de arequipe",
+      "descripcion": "Galletas suaves de maicena rellenas con arequipe artesanal",
+      "precio": 24000,
+      "costoUnitario": 13500,
+      "categoria": "reposteria",
+      "activo": true
+    }
+  ],
+  "inventario": [
+    {
+      "id": "1",
+      "sku": "INS-HAR-01",
+      "nombre": "Harina de trigo pastelera",
+      "tipo": "insumo",
+      "unidad": "kg",
+      "stockActual": 28.5,
+      "stockMinimo": 10,
+      "costoUnitario": 3200
+    },
+    {
+      "id": "2",
+      "sku": "INS-CHO-02",
+      "nombre": "Cobertura de chocolate 70%",
+      "tipo": "insumo",
+      "unidad": "kg",
+      "stockActual": 6,
+      "stockMinimo": 8,
+      "costoUnitario": 29500
+    }
+  ],
+  "movimientosInventario": [
+    {
+      "id": "1",
+      "inventarioId": "1",
+      "tipoMovimiento": "entrada",
+      "cantidad": 30,
+      "fecha": "2026-11-01",
+      "motivo": "Compra inicial de insumos"
+    },
+    {
+      "id": "2",
+      "inventarioId": "1",
+      "tipoMovimiento": "salida",
+      "cantidad": 1.5,
+      "fecha": "2026-11-01",
+      "motivo": "Producción de tortas del día"
+    }
+  ],
+  "pedidos": [
+    {
+      "id": "1",
+      "clienteId": "1",
+      "productoId": "1",
+      "cantidad": 1,
+      "precioUnitario": 58000,
+      "total": 58000,
+      "canal": "web",
+      "estado": "en_preparacion",
+      "fechaPedido": "2026-11-01",
+      "fechaEntrega": "2026-11-03"
+    },
+    {
+      "id": "2",
+      "clienteId": "2",
+      "productoId": "2",
+      "cantidad": 5,
+      "precioUnitario": 24000,
+      "total": 120000,
+      "canal": "escritorio",
+      "estado": "pendiente",
+      "fechaPedido": "2026-11-01",
+      "fechaEntrega": "2026-11-04"
+    },
+    {
+      "clienteId": "QjwE-X7",
+      "productoId": "1",
+      "cantidad": 1,
+      "precioUnitario": 58000,
+      "total": 58000,
+      "direccion": "calle 1 avenida 54",
+      "canal": "web",
+      "estado": "pendiente",
+      "fechaPedido": "2026-12-07",
+      "fechaEntrega": "2026-12-15",
+      "id": "nb8kFQn"
+    }
+  ],
+  "ventas": [
+    {
+      "id": "1",
+      "pedidoId": "1",
+      "clienteId": "1",
+      "total": 58000,
+      "metodoPago": "transferencia",
+      "fecha": "2026-11-01"
+    }
+  ],
+  "pagos": [
+    {
+      "id": "1",
+      "ventaId": "1",
+      "monto": 58000,
+      "metodo": "transferencia",
+      "estado": "confirmado",
+      "fecha": "2026-11-01"
+    }
+  ],
+  "costosFijos": [
+    {
+      "id": "1",
+      "concepto": "Arriendo y servicios operativos",
+      "montoMensual": 1150000,
+      "periodo": "2026-11"
+    },
+    {
+      "id": "2",
+      "concepto": "Mantenimiento y empaques base",
+      "montoMensual": 300000,
+      "periodo": "2026-11"
+    }
+  ],
+  "puntoEquilibrio": [
+    {
+      "id": "1",
+      "periodo": "2026-11",
+      "costosFijosTotales": 1450000,
+      "precioPromedio": 41000,
+      "costoVariablePromedio": 23750,
+      "margenContribucionUnitario": 17250,
+      "unidadesEquilibrio": 85,
+      "ingresosEquilibrio": 3485000
+    }
+  ],
+  "calificaciones": [
+    {
+      "id": "1",
+      "clienteId": "1",
+      "productoId": "1",
+      "puntuacion": 5,
+      "comentario": "Excelente sabor y presentación puntual."
+    }
+  ],
+  "auditoria": [
+    {
+      "id": "1",
+      "usuarioId": "1",
+      "accion": "CREAR_PEDIDO",
+      "recurso": "pedidos/1",
+      "fecha": "2026-11-01"
+    }
+  ],
+  "proveedores": [
+    {
+      "id": "1",
+      "empresa": "Distribuidora La Leche",
+      "contacto": "Ventas",
+      "telefono": "3009990000"
+    }
+  ],
+  "recetas": [
+    {
+      "id": "1",
+      "productoId": "1",
+      "inventarioId": "1",
+      "cantidad": 0.5
+    }
+  ],
+  "metodosPago": [
+    {
+      "id": "1",
+      "nombre": "Efectivo",
+      "descripcion": "Pago en punto o entrega"
+    },
+    {
+      "id": "2",
+      "nombre": "Transferencia",
+      "descripcion": "Banco o billetera digital"
+    },
+    {
+      "id": "3",
+      "nombre": "Tarjeta",
+      "descripcion": "Débito o crédito"
+    }
+  ],
+  "descuentos": [
+    {
+      "id": "1",
+      "nombre": "Cliente frecuente",
+      "codigo": "FREQ10",
+      "porcentaje": 10
+    },
+    {
+      "id": "2",
+      "nombre": "Promoción apertura",
+      "codigo": "OPEN15",
+      "porcentaje": 15
+    }
+  ],
+  "mensajes": [
+    {
+      "id": "1",
+      "nombre": "Ana Torres",
+      "correo": "ana.torres@mail.com",
+      "asunto": "Pedido especial",
+      "mensaje": "Quisiera cotizar para un evento"
+    }
+  ]
+}

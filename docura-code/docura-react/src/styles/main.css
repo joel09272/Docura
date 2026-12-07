@@ -1,0 +1,22 @@
+:root { --crema: #faf2e7; --arena: #f5e6c8; --cafe: #4a3023; --lima: #c9dd78; --verde: #5f8f32; }
+body { background: var(--crema); color: var(--cafe); }
+h1, h2, .marca { font-family: Georgia, serif; }
+.avatar { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; }
+.foto { height: 180px; object-fit: cover; }
+.logo { height: 64px; mix-blend-mode: multiply; }
+.navbar { background: var(--crema); border-bottom: 1px solid var(--arena); }
+.btn-dark { --bs-btn-bg: var(--lima); --bs-btn-border-color: var(--lima); --bs-btn-color: var(--cafe); --bs-btn-hover-bg: var(--verde); --bs-btn-hover-border-color: var(--verde); --bs-btn-active-bg: var(--verde); --bs-btn-disabled-bg: var(--lima); --bs-btn-disabled-color: var(--cafe); --bs-btn-disabled-border-color: var(--lima); }
+.docura-sidebar { background: var(--arena); }
+.docura-sidebar .nav-link { color: var(--cafe); }
+.docura-sidebar .nav-link.active { background: var(--lima); color: var(--cafe); }
+.card, .table-responsive { border: 1px solid var(--arena); border-radius: .75rem; }
+.portada { display: grid; grid-template-columns: 1fr 1.2fr; gap: 2rem; align-items: center; padding: 2rem 5vw; }
+.portada h1 { font-size: 2.8rem; }
+.portada h1 span { color: var(--verde); }
+.portada img { width: 100%; border-radius: 1rem; }
+.pie { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: space-between; align-items: center; background: var(--cafe); color: white; padding: 1.5rem 5vw; }
+.pie a { color: white; margin-right: 1rem; }
+.pie small { display: block; font-size: .7rem; }
+.acceso { display: grid; grid-template-columns: 1fr 1.6fr; min-height: calc(100vh - 90px); }
+.acceso > img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 767px) { .portada, .acceso { grid-template-columns: 1fr; } .acceso > img { display: none; } }
